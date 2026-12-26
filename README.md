@@ -1,5 +1,38 @@
 # ⌨️ XMG-KB
 
+> [!IMPORTANT]
+> **Looking for a more advanced solution?**
+>
+> XMG-KB represents an earlier stage of my Linux hardware control development for the XMG FUSION E24.
+>
+> I have since developed and released **[Linux Control Center for XMG (LCC)](https://github.com/Gerald-Ha/Linux-Control-Center-XMG-Fusion)**, a significantly more comprehensive hardware control application based on extensive reverse engineering, firmware analysis, and physical hardware validation.
+>
+> LCC offers:
+>
+> - Native Rust/GPUI graphical interface
+> - Individual per-key RGB customization
+> - Extended native lighting effects and controls
+> - Music-reactive keyboard lighting
+> - Automatic keyboard lighting inactivity management
+> - Improved hardware lifecycle and configuration restoration
+> - Firmware-controlled custom CPU and GPU fan curves
+> - Dedicated Linux kernel modules
+> - Native battery charging profiles
+> - Hardware monitoring and CPU Turbo control
+> - Suspend, resume, and hibernate integration
+>
+> **For XMG FUSION E24 users, LCC is the recommended solution.**
+>
+> - [GitHub Repository](https://github.com/Gerald-Ha/Linux-Control-Center-XMG-Fusion)
+> - [Download Latest Release](https://github.com/Gerald-Ha/Linux-Control-Center-XMG-Fusion/releases/latest)
+> - [Project Website](https://gerald-hasani.com/projects/linux-control-center-for-xmg-fusion)
+> - [Technical Research and Reverse Engineering](https://gerald-hasani.com/research/xmg-fusion-e24-reverse-engineering-and-native-linux-hardware-control-center)
+>
+> XMG-KB remains available as a standalone, lightweight command-line alternative under the MIT License.
+>
+> **Do not run both applications simultaneously to control the same keyboard.** Their hardware commands and automatic restoration services may conflict.
+
+
 **RGB Keyboard Controller for Linux**
 
 A user-friendly tool to control RGB keyboard backlighting on laptops with ITE 8291 controller.
